@@ -24,7 +24,7 @@ A simple Node.js script that monitors server votes from [ServerList.gg](https://
 1. **Clone this repository**:
     ```bash
     git clone https://github.com/Korivash/Servergg-Vote-Tracker
-    cd vote-notification-bot
+    cd Servergg-Vote-Tracker
     ```
 
 2. **Install the dependencies**:
